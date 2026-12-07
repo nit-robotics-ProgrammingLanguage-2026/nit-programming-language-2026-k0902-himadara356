@@ -11,6 +11,7 @@ int main(void)
     
     /* TODO: 10個の整数を読み込み、平均値を計算して %.2f で表示 */
     scanf("%lf", &data[0]);
+    sum += data[0];
     for (int i = 1; i < NUM; i++)
       {
     scanf(",%lf", &data[i]);
